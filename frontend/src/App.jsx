@@ -300,7 +300,8 @@ const App = () => {
       {/* Navbar */}
       <nav className="navbar">
         <div className="logo">
-          <img src="https://www.jue.ac.jp/wp/wp-content/themes/jue-re/img/logo-sp.svg" alt="JUE Logo" />
+          <h1>JUE</h1>
+          {/* <img src="https://www.jue.ac.jp/wp/wp-content/themes/jue-re/img/logo-sp.svg" alt="JUE Logo" /> */}
         </div>
         <ul className="nav-links">
           <li><a href="#about">About</a></li>
